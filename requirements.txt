@@ -1,0 +1,3 @@
+discord.py==2.6.0       # Librairie principale pour Discord
+aiohttp>=3.8.5          # Utilisée par discord.py pour les requêtes HTTP asynchrones
+python-dotenv>=1.0.0    # Pour charger facilement les variables d'environnement (.env)
